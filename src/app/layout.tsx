@@ -1,7 +1,25 @@
 import type { Metadata } from 'next';
 import { Cormorant_Garamond, Manrope } from 'next/font/google';
 import './editorial.scss';
+import { isProductionSite, siteUrl } from '../lib/site';
 const serif = Cormorant_Garamond({subsets:['latin','latin-ext','cyrillic'],weight:['300','400','500'],style:['normal','italic'],variable:'--serif',display:'swap'});
 const sans = Manrope({subsets:['latin','latin-ext','cyrillic'],variable:'--sans',display:'swap'});
-export const metadata: Metadata = {metadataBase:new URL('https://cherini.tr'),title:'CHERINI — İstanbul’da üretilir',description:'CHERINI. İstanbul, Türkiye’de ayakkabı üretimi. MAKRO AYAKKABI İMALAT, Zeytinburnu.',robots:{index:false,follow:false},icons:{icon:{url:'/logo-round.svg',type:'image/svg+xml',sizes:'any'},apple:'/logo.png'}};
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  title: 'CHERINI — İstanbul’da üretilir',
+  description: 'CHERINI. İstanbul, Türkiye’de ayakkabı üretimi. MAKRO AYAKKABI İMALAT, Zeytinburnu.',
+  alternates: { canonical: '/' },
+  robots: { index: isProductionSite, follow: isProductionSite },
+  openGraph: {
+    type: 'website', url: '/', locale: 'tr_TR', siteName: 'Andriano Cherini',
+    title: 'CHERINI — İstanbul’da üretilir',
+    description: 'Türkiye’de ayakkabı üretimi. MAKRO AYAKKABI İMALAT.',
+    images: [{ url: '/logo.png', width: 512, height: 512, alt: 'Andriano Cherini' }],
+  },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || undefined,
+    yandex: process.env.NEXT_PUBLIC_YANDEX_VERIFICATION || undefined,
+  },
+  icons: { icon: { url: '/logo-round.svg', type: 'image/svg+xml', sizes: 'any' }, apple: '/logo.png' },
+};
 export default function Layout({children}:{children:React.ReactNode}) {return <html lang="tr"><body className={`${serif.variable} ${sans.variable}`}>{children}</body></html>}

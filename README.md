@@ -5,11 +5,15 @@ Separate presentation landing page for cherini.tr, built with Next.js 15, React 
 ## Run
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Open http://localhost:3001. Production: `npm run build`, then `npm start`.
+Use Node 22. Open http://localhost:3001 for development. Production: `npm run build`, then `npm start` (port 3000). `npm run start:preview` uses port 3001.
+
+## Coolify
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for the Dockerfile build pack, port 3000, `/api/health`, DNS and build variables. `npm ci` uses the committed lockfile. Docker runs the standalone server as a non-root user.
 
 The project lives in `C:/Users/user/Documents/web/cherini.tr` and uses its own installed dependencies and Git repository.
 
@@ -19,7 +23,7 @@ Manufacturer: MAKRO AYAKKABI İMALAT. Address transcribed from the supplied EAC 
 
 Photos are illustrative stock images; they do not document the actual factory or products. Replace these before launch with brand photography. Photo sources: Unsplash, David Lezcano (https://unsplash.com/photos/NfZiOJzZgcg); Istanbul and leather texture sources recorded in ASSETS.md.
 
-Search indexing is disabled for the preview. Before a public launch: confirm the official Turkish spelling of the address, replace stock images, add verified business contacts, and enable indexing in src/app/layout.tsx. Russian can be removed from the Locale type, dictionaries, language buttons and persisted-language validation in src/app/page.tsx.
+Search indexing is disabled unless `NEXT_PUBLIC_SITE_ENV=production` is set at build time. `NEXT_PUBLIC_SITE_URL` defaults to `https://cherini.tr`. See `.env.example`. Before a public launch: confirm the official Turkish spelling of the address, replace stock images and add verified business contacts. Russian can be removed from the Locale type, dictionaries, language buttons, persisted-language validation in src/app/page.tsx and src/app/production-content.ts.
 
 ## Manufacturing content
 
