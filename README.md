@@ -27,4 +27,6 @@ Search indexing is disabled unless `NEXT_PUBLIC_SITE_ENV=production` is set at b
 
 ## Manufacturing content
 
+Client-approved terminology: «Зарубежное производство — Турция» / “Offshore manufacturing — Turkey” / “Yurt dışı üretim — Türkiye”. The client supplied the franchise arrangement and requested “stitched in Turkey” wording; these details are separate from the supplied declaration. The public presentation includes business footwear and excludes sports categories. The localized site uses `translate="no"` to avoid browser translation corrupting brand names and language controls.
+
 `src/app/production-content.ts` contains the expanded manufacturing copy in Turkish, English and Russian. Materials, serial-production scope, adult autumn–winter scope, attachment methods and standards references come from the supplied declaration. The manufacturing-stage section is a general explanation, not a verified factory process sheet. Production capacity, delivery times, machinery, minimum orders and private-label services are not asserted. The page does not publish the applicant's personal information or the full unredacted declaration.

@@ -39,7 +39,7 @@ export function ManufacturingJourney({ content: c }: { content: Content }) {
 export function ManufacturingEvidence({ content: c }: { content: Content }) {
   return <>
     <section className="production-evidence section">
-      <div className="evidence-title" data-reveal><p className="eyebrow">{c.evidenceTag}</p><h2>{c.evidenceTitle}</h2><img src="/logo-round.svg" alt="Andriano Cherini" width="100" height="100" loading="lazy" /></div>
+      <div className="evidence-title" data-reveal><p className="eyebrow">{c.evidenceTag}</p><h2>{c.evidenceTitle}</h2><img src="/logo-round.svg" alt={c.brand} width="100" height="100" loading="lazy" /></div>
       <div className="evidence-list" data-reveal>{c.evidence.map(([title, text]) => <article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
     </section>
     <section className="production-faq section">

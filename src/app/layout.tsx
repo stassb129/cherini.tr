@@ -6,14 +6,14 @@ const serif = Cormorant_Garamond({subsets:['latin','latin-ext','cyrillic'],weigh
 const sans = Manrope({subsets:['latin','latin-ext','cyrillic'],variable:'--sans',display:'swap'});
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'CHERINI — İstanbul’da üretilir',
-  description: 'CHERINI. İstanbul, Türkiye’de ayakkabı üretimi. MAKRO AYAKKABI İMALAT, Zeytinburnu.',
+  title: 'Andriano Cherini — Yurt dışı üretim, Türkiye',
+  description: 'Andriano Cherini. Yurt dışı üretim — Türkiye. Franchise kapsamında MAKRO AYAKKABI İMALAT tarafından dikilen ayakkabılar.',
   alternates: { canonical: '/' },
   robots: { index: isProductionSite, follow: isProductionSite },
   openGraph: {
     type: 'website', url: '/', locale: 'tr_TR', siteName: 'Andriano Cherini',
-    title: 'CHERINI — İstanbul’da üretilir',
-    description: 'Türkiye’de ayakkabı üretimi. MAKRO AYAKKABI İMALAT.',
+    title: 'Andriano Cherini — Yurt dışı üretim, Türkiye',
+    description: 'Yurt dışı üretim — Türkiye. Franchise kapsamında MAKRO AYAKKABI İMALAT tarafından dikilen ayakkabılar.',
     images: [{ url: '/logo.png', width: 512, height: 512, alt: 'Andriano Cherini' }],
   },
   verification: {
@@ -22,4 +22,4 @@ export const metadata: Metadata = {
   },
   icons: { icon: { url: '/logo-round.svg', type: 'image/svg+xml', sizes: 'any' }, apple: '/logo.png' },
 };
-export default function Layout({children}:{children:React.ReactNode}) {return <html lang="tr"><body className={`${serif.variable} ${sans.variable}`}>{children}</body></html>}
+export default function Layout({children}:{children:React.ReactNode}) {return <html lang="tr" translate="no"><body className={`${serif.variable} ${sans.variable}`}>{children}</body></html>}
