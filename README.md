@@ -1,0 +1,26 @@
+# CHERINI Türkiye
+
+Separate presentation landing page for cherini.tr, built with Next.js 15, React 19, TypeScript, SCSS, GSAP and Lenis. Turkish is the default language; English and Russian are available in the header. Language preference is stored locally.
+
+## Run
+
+```sh
+npm install
+npm run dev
+```
+
+Open http://localhost:3001. Production: `npm run build`, then `npm start`.
+
+The project lives in `C:/Users/user/Documents/web/cherini.tr` and uses its own installed dependencies and Git repository.
+
+## Content
+
+Manufacturer: MAKRO AYAKKABI İMALAT. Address transcribed from the supplied EAC declaration: Çırpıcı Mahallesi, Karanfil Sokak, No: 12/A, Zeytinburnu, İstanbul, Türkiye. The supplied document is a declaration of conformity, not a Turkish manufacturing licence. The landing does not publish applicant personal information. No invented production statistics, history, customer references or contact details are used.
+
+Photos are illustrative stock images; they do not document the actual factory or products. Replace these before launch with brand photography. Photo sources: Unsplash, David Lezcano (https://unsplash.com/photos/NfZiOJzZgcg); Istanbul and leather texture sources recorded in ASSETS.md.
+
+Search indexing is disabled for the preview. Before a public launch: confirm the official Turkish spelling of the address, replace stock images, add verified business contacts, and enable indexing in src/app/layout.tsx. Russian can be removed from the Locale type, dictionaries, language buttons and persisted-language validation in src/app/page.tsx.
+
+## Manufacturing content
+
+`src/app/production-content.ts` contains the expanded manufacturing copy in Turkish, English and Russian. Materials, serial-production scope, adult autumn–winter scope, attachment methods and standards references come from the supplied declaration. The manufacturing-stage section is a general explanation, not a verified factory process sheet. Production capacity, delivery times, machinery, minimum orders and private-label services are not asserted. The page does not publish the applicant's personal information or the full unredacted declaration.
