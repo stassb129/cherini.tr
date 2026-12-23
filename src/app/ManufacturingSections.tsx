@@ -29,7 +29,7 @@ export function ManufacturingJourney({ content: c }: { content: Content }) {
         </details>)}</div>
       </div>
     </section>
-    <section className="production-range section">
+    <section className="production-range section" id="footwear-range">
       <div className="section-heading" data-reveal><p className="eyebrow">{c.rangeTag}</p><h2>{c.rangeTitle}</h2><p className="section-intro">{c.rangeIntro}</p></div>
       <div className="range-grid">{c.ranges.map(([title, text]) => <article key={title} data-reveal><span className="range-line" aria-hidden="true"/><h3>{title}</h3><p>{text}</p></article>)}</div>
     </section>

@@ -1,5 +1,12 @@
 # Illustrative stock images
 
+## Current generated material images
+
+- `cherini-outsole-workshop.png`: generated editorial photograph of a finished outsole with a closed heel on a cobbler's workbench. The client's outsole reference determines the small single-line ANDRIANO CHERINI mark across the waist and the size 42 beneath it.
+- `cherini-lining-workshop.png`: generated editorial photograph of a men's structured leather shoe interior on the same workshop bench. The client's new insole reference determines the black leather heel bed, perimeter stitching and centered silver-white official coat of arms printed directly onto leather, replacing the previous rectangular name patch.
+
+Both images were generated with built-in Imagegen using the client's supplied photographs and official logo as references. The marketplace/card photographs themselves are not published. The new compositions show a wooden workshop bench, lasts, tools and leather offcuts in a muted espresso, graphite and olive-grey palette matched to upper-crafting.jpg. These are generated illustrations, not documentary photographs of the factory. Previous studio versions are retained but unused. Full generation prompts are recorded in image-prompts-workshop.md. The historical stock selections below no longer describe the two current material cards.
+
 - editorial.jpg: David Lezcano / Unsplash, https://unsplash.com/photos/NfZiOJzZgcg ; image photo-1490114538077-0a7f8cb49891.
 - istanbul.jpg: Unsplash image photo-1524231757912-21f4fe3a7200, https://images.unsplash.com/photo-1524231757912-21f4fe3a7200 . Istanbul cityscape.
 - texture.jpg: Unsplash image photo-1520639888713-7851133b1ed0, https://images.unsplash.com/photo-1520639888713-7851133b1ed0 . Illustrative footwear lifestyle.
